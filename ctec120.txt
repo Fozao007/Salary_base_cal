@@ -1,0 +1,10 @@
+James Smith 28 25.50 Maryland
+Maria Garcia 34 30.00 Virginia
+Robert Johnson 45 42.25 Texas
+Linda Williams 22 18.75 Florida
+Michael Brown 31 22.00 Georgia
+Sarah Miller 29 27.50 Ohio
+David Davis 52 55.00 California
+Karen Taylor 38 33.25 Arizona
+Steven Wilson 26 21.00 Nevada
+Donna Moore 41 38.00 Michigan
